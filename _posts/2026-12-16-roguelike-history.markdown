@@ -5,9 +5,9 @@ date: 2026-12-16 06:00:00 +0000
 categories: gamedev
 ---
 
-_AI Usage Disclosure: I had the AI to generate me the SVG diagram in this post based on a description. AI had no other input into the content of this post._
-
 I've been working on a Roguelike, very early stages, just to stretch my coding muscles. No AI, all hand coded, gotta keep my eye in.
+
+_AI Usage Disclosure: I had the AI to generate me the SVG diagram in this post based on a description. AI had no other input into the content of this post._
 
 I've made quite a few roguelikes, and I wanted to come up with something technically stretching. I decided that I want to implement an unlimited history with the ability to rewind time to any point, and choose a new action creating "branching" timelines that you would then be able to jump around.
 
